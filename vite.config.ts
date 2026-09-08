@@ -11,6 +11,10 @@ export default defineConfig({
                     filename.split(/[/\\]/).includes('node_modules') ? undefined : true
             },
 
+            prerender: {
+                handleHttpError: 'ignore'
+            },
+
             // Use the static adapter for Hostinger file uplod
             adapter: adapter({
                 fallback: 'index.html'

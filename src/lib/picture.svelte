@@ -1,16 +1,4 @@
-<script lang="ts">
-  interface Props {
-    imagesrc: string;
-    imagesrc_dark?: string | null;
-    class?: string;
-    width: string | number;
-    height: string | number;
-    fetch?: 'high' | 'low' | 'auto';
-    loading?: 'eager' | 'lazy';
-    style?: string;
-    alt?: string;
-  }
-
+<script>
   let {
     imagesrc,
     imagesrc_dark = null,
@@ -21,7 +9,7 @@
     loading,
     style = '',
     alt = ''
-  }: Props = $props();
+  } = $props();
 
   let hasRealDarkMode = $derived(Boolean(imagesrc_dark && imagesrc_dark !== '/assets/images/gijsmemo.webp'));
   let isLocalAsset = $derived(imagesrc.includes('/assets/images'));

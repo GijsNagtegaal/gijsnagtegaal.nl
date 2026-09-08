@@ -1,4 +1,4 @@
-<script lang="ts">
+<script>
 import Head from '$lib/Head.svelte';
 import Header from '$lib/Header.svelte';
 import Picture from '$lib/picture.svelte';
@@ -8,9 +8,7 @@ import Heading from '$lib/GeneralHeading.svelte';
 import Arrow from '$lib/Arrow.svelte';
 import TechStack from '$lib/TechStack.svelte';
 
-import type { PageProps } from './$types';
-
-let { data }: PageProps = $props();
+let { data } = $props();
 </script>
 
 <Head />

@@ -1,10 +1,9 @@
-<script lang="ts">
-	import type { PageProps } from './$types';
+<script>
 	import Head from '$lib/Head.svelte';
 	import Header from '$lib/Header.svelte';
 	import PortfolioItem from '$lib/PortfolioItem.svelte';
 
-	let { data }: PageProps = $props();
+	let { data } = $props();
 </script>
 
 <Head />

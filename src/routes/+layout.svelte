@@ -1,4 +1,4 @@
-<script lang="ts">
+<script>
 	import { onNavigate } from '$app/navigation';
 
 	let { children } = $props();
@@ -6,7 +6,7 @@
 	onNavigate((navigation) => {
 		if (!document.startViewTransition) return;
 
-		return new Promise<void>((resolve) => {
+		return new Promise((resolve) => {
 			document.startViewTransition(async () => {
 				resolve();
 				await navigation.complete;

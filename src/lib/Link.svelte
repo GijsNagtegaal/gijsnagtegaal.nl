@@ -1,11 +1,5 @@
-<script lang="ts">
-	interface Props {
-		content: string;
-		custom_class?: string;
-		svg?: boolean | string;
-	}
-
-	let { content, custom_class = '', svg = false }: Props = $props();
+<script>
+	let { content, custom_class = '', svg = false } = $props();
 </script>
 
 <a class={custom_class} href="/portfolio">

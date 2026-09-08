@@ -1,12 +1,7 @@
-<script lang="ts">
+<script>
 	import Picture from '$lib/picture.svelte';
-	import type { TechStackItem } from '$lib/types';
 
-	interface Props {
-		items: TechStackItem[];
-	}
-
-	let { items }: Props = $props();
+	let { items } = $props();
 </script>
 
 <section class="techstack">

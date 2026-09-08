@@ -1,13 +1,7 @@
-<script lang="ts">
+<script>
 	import Picture from '$lib/picture.svelte';
-	import type { PortfolioProject } from '$lib/types';
 
-	interface Props {
-		project: PortfolioProject;
-		customclass?: string;
-	}
-
-	let { project, customclass = '' }: Props = $props();
+	let { project, customclass = '' } = $props();
 </script>
 
 <article class="portfolio-item {customclass}">
