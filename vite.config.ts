@@ -11,7 +11,7 @@ export default defineConfig({
                     filename.split(/[/\\]/).includes('node_modules') ? undefined : true
             },
 
-            // Use the static adapter for Hostinger file upload
+            // Use the static adapter for Hostinger file uplod
             adapter: adapter({
                 fallback: 'index.html'
             })
